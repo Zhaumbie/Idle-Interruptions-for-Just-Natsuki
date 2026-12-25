@@ -89,7 +89,6 @@ ___
 2. Download the [latest release](https://github.com/Zhaumbie/Idle-Interruptions-for-Just-Natsuki/releases/latest).
 3. Copy everything inside the release's `game` folder into your Just Natsuki `game` folder.
 4. Launch JN.
-5. Next time you catch her daydreaming, ask her what she was thinking about. I'm particularly fond of her idea for the dust jacket of *Parfait Girls*.
 
 ---
 
